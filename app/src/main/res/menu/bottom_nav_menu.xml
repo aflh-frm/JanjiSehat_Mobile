@@ -12,6 +12,11 @@
         android:id="@+id/nav_tiket"
         android:icon="@drawable/ic_ticket"
         android:title="Tiket" />
+
+    <item
+        android:id="@+id/nav_catatan"
+        android:icon="@drawable/ic_notes"
+        android:title="Catatan" />
     <item
         android:id="@+id/nav_profil"
         android:icon="@drawable/ic_person"

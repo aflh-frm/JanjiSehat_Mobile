@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    id("com.google.devtools.ksp")   // Materi Pertemuan 12: generate kode Room
 }
 
 android {
@@ -50,4 +51,10 @@ dependencies {
     implementation("androidx.viewpager2:viewpager2:1.1.0")         // Onboarding (ViewPager2)
     implementation("com.tbuonomo:dotsindicator:5.1.0")             // Penanda halaman onboarding
     implementation("com.google.zxing:core:3.5.3")                  // Generate QR Code e-tiket
+
+    // Materi Pertemuan 12: Room Database (fitur Catatan Saya)
+    val roomVersion = "2.8.4"
+    implementation("androidx.room:room-runtime:$roomVersion")
+    implementation("androidx.room:room-ktx:$roomVersion")
+    ksp("androidx.room:room-compiler:$roomVersion")
 }

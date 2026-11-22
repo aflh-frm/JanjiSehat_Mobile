@@ -42,7 +42,7 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
-        <!-- Beranda, Jelajah, Tiket, Profil (Bottom Navigation) -->
+        <!-- Beranda, Jelajah, Tiket, Catatan, Profil (Bottom Navigation) -->
         <activity
             android:name=".BaseActivity"
             android:exported="false"
@@ -70,6 +70,12 @@
         <activity
             android:name=".profil.FaqActivity"
             android:exported="false" />
+
+        <!-- Form Catatan (materi Pertemuan 12: Room Database) -->
+        <activity
+            android:name=".catatan.CatatanFormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
 
         <!-- Pusat Bantuan (WebView) -->
         <activity

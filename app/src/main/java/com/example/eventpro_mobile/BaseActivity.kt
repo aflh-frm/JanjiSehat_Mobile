@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.fragment.app.Fragment
+import com.example.eventpro_mobile.catatan.CatatanFragment
 import com.example.eventpro_mobile.databinding.ActivityBaseBinding
 import com.example.eventpro_mobile.home.HomeFragment
 import com.example.eventpro_mobile.jelajah.JelajahFragment
@@ -16,7 +17,8 @@ import com.example.eventpro_mobile.profil.ProfilFragment
 import com.example.eventpro_mobile.tiket.TiketFragment
 
 /**
- * Activity utama dengan Bottom Navigation: Beranda, Jelajah, Tiket, Profil (materi P7).
+ * Activity utama dengan Bottom Navigation: Beranda, Jelajah, Tiket, Catatan, Profil (materi P7).
+ * Tab Catatan = materi Pertemuan 12 (Room Database).
  */
 class BaseActivity : AppCompatActivity() {
 
@@ -47,6 +49,7 @@ class BaseActivity : AppCompatActivity() {
                 R.id.nav_beranda -> replaceFragment(HomeFragment())
                 R.id.nav_jelajah -> replaceFragment(JelajahFragment())
                 R.id.nav_tiket -> replaceFragment(TiketFragment())
+                R.id.nav_catatan -> replaceFragment(CatatanFragment())
                 R.id.nav_profil -> replaceFragment(ProfilFragment())
                 else -> return@setOnItemSelectedListener false
             }
@@ -103,6 +106,7 @@ class BaseActivity : AppCompatActivity() {
             val fragment = when (tabId) {
                 R.id.nav_jelajah -> JelajahFragment()
                 R.id.nav_tiket -> TiketFragment()
+                R.id.nav_catatan -> CatatanFragment()
                 R.id.nav_profil -> ProfilFragment()
                 else -> HomeFragment()
             }
