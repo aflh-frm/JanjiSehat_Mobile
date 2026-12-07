@@ -8,6 +8,7 @@ import android.view.ViewGroup
 import android.view.inputmethod.EditorInfo
 import android.widget.Toast
 import androidx.fragment.app.Fragment
+import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.eventpro_mobile.BaseActivity
 import com.example.eventpro_mobile.DetailActivity
@@ -22,6 +23,7 @@ import com.example.eventpro_mobile.util.initials
 import com.example.eventpro_mobile.util.setLightStatusBar
 import com.google.android.material.chip.Chip
 import com.google.android.material.snackbar.Snackbar
+import kotlinx.coroutines.launch
 
 /**
  * 04 Beranda Peserta.
@@ -77,6 +79,11 @@ class HomeFragment : Fragment() {
 
         setupCategoryChips()
         showLatestEvents()
+
+        // Ambil data event terbaru dari Supabase, lalu muat ulang daftar "Event Terbaru"
+        viewLifecycleOwner.lifecycleScope.launch {
+            if (EventRepository.syncFromSupabase() && _binding != null) showLatestEvents()
+        }
     }
 
     override fun onResume() {

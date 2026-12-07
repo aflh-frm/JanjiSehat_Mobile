@@ -18,7 +18,9 @@ data class Event(
     val remaining: Int,
     val price: Int,            // 0 berarti gratis
     val description: String,
-    val imageUrl: String
+    val imageUrl: String,
+    val latitude: Double? = null,   // koordinat lokasi untuk peta (null = dicari otomatis lewat Geocoder)
+    val longitude: Double? = null
 ) {
     val isFree: Boolean get() = price == 0
 }

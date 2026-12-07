@@ -1,5 +1,7 @@
 package com.example.eventpro_mobile.data
 
+import com.example.eventpro_mobile.data.api.RetrofitClient
+
 /**
  * Sumber data event. Belum ada backend, jadi data disimpan di dalam aplikasi
  * (sama seperti messageList di materi ListView Custom Adapter).
@@ -23,7 +25,8 @@ object EventRepository {
         BERBAYAR("Berbayar")
     }
 
-    private val events = listOf(
+    // Data lokal = cadangan (fallback) saat offline
+    private val localEvents = listOf(
         Event(
             id = 1,
             title = "Workshop UI/UX Design 2025",
@@ -60,7 +63,9 @@ object EventRepository {
             description = "Seminar praktis untuk pelaku UMKM: membangun brand di media sosial, " +
                 "membuat konten yang menjual, dan memanfaatkan marketplace serta iklan berbayar " +
                 "dengan budget terbatas.",
-            imageUrl = "https://picsum.photos/seed/eventpro-marketing/600/400"
+            imageUrl = "https://picsum.photos/seed/eventpro-marketing/600/400",
+            latitude = 0.5153,
+            longitude = 101.4479
         ),
         Event(
             id = 3,
@@ -96,7 +101,9 @@ object EventRepository {
             price = 50000,
             description = "Konser amal yang menampilkan band kampus dan musisi lokal. " +
                 "Seluruh keuntungan disalurkan untuk beasiswa pendidikan anak di daerah 3T.",
-            imageUrl = "https://picsum.photos/seed/eventpro-konser/600/400"
+            imageUrl = "https://picsum.photos/seed/eventpro-konser/600/400",
+            latitude = 0.5089,
+            longitude = 101.4489
         ),
         Event(
             id = 5,
@@ -114,7 +121,9 @@ object EventRepository {
             price = 500000,
             description = "Bootcamp intensif membangun aplikasi web dari nol dengan Laravel: " +
                 "routing, Eloquent ORM, autentikasi, REST API, sampai deploy ke server.",
-            imageUrl = "https://picsum.photos/seed/eventpro-laravel/600/400"
+            imageUrl = "https://picsum.photos/seed/eventpro-laravel/600/400",
+            latitude = 0.5706,
+            longitude = 101.4255
         ),
         Event(
             id = 6,
@@ -132,7 +141,9 @@ object EventRepository {
             price = 100000,
             description = "Bagaimana kecerdasan buatan mengubah cara belajar dan mengajar. " +
                 "Menghadirkan pembicara dari kampus dan industri teknologi.",
-            imageUrl = "https://picsum.photos/seed/eventpro-ai/600/400"
+            imageUrl = "https://picsum.photos/seed/eventpro-ai/600/400",
+            latitude = 0.5706,
+            longitude = 101.4255
         ),
         Event(
             id = 7,
@@ -168,9 +179,57 @@ object EventRepository {
             price = 0,
             description = "Cerita para founder startup lokal tentang membangun produk, " +
                 "mencari pendanaan, dan bertahan di tahun-tahun pertama.",
-            imageUrl = "https://picsum.photos/seed/eventpro-startup/600/400"
+            imageUrl = "https://picsum.photos/seed/eventpro-startup/600/400",
+            latitude = 0.4886,
+            longitude = 101.434
         )
     )
+
+    // Data yang sedang dipakai aplikasi: awalnya lokal, diganti data Supabase setelah sync berhasil
+    @Volatile
+    private var events: List<Event> = localEvents
+
+    /** true jika data yang tampil sudah berasal dari Supabase. */
+    var isFromCloud = false
+        private set
+
+    /**
+     * Ambil tabel mobile.event dari Supabase lalu ganti data lokal.
+     * Return true jika berhasil; jika gagal (offline), data lokal tetap dipakai.
+     */
+    suspend fun syncFromSupabase(): Boolean = try {
+        val remote = RetrofitClient.service.getEvents(RetrofitClient.API_KEY)
+        if (remote.isNotEmpty()) {
+            events = remote.map { item ->
+                val online = item.location.contains("Zoom", true) ||
+                    item.location.contains("Meet", true) ||
+                    item.location.contains("Online", true)
+                Event(
+                    id = item.id.toInt(),
+                    title = item.title,
+                    category = item.category,
+                    organizer = item.organizer,
+                    dayDate = item.eventDate,
+                    shortDate = item.eventDate,
+                    time = "09:00 - 15:00 WIB",
+                    location = item.location,
+                    locationNote = if (online) "Link dikirim setelah pendaftaran" else "Lokasi acara",
+                    isOnline = online,
+                    quota = 100,
+                    remaining = 50,
+                    price = item.price.toInt(),
+                    description = "Event ${item.title} yang diselenggarakan oleh ${item.organizer}.",
+                    imageUrl = "https://picsum.photos/seed/eventpro-${item.id}/600/400",
+                    latitude = item.latitude,
+                    longitude = item.longitude
+                )
+            }
+            isFromCloud = true
+        }
+        true
+    } catch (e: Exception) {
+        false
+    }
 
     fun getAll(): List<Event> = events
 

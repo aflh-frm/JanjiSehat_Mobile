@@ -61,4 +61,7 @@ dependencies {
     // Materi Pertemuan 13
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+
+    // Fitur tambahan: peta lokasi event (OpenStreetMap, tanpa API key)
+    implementation("org.osmdroid:osmdroid-android:6.1.20")
 }

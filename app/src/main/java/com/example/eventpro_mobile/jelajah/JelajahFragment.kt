@@ -19,9 +19,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.eventpro_mobile.BaseActivity
 import com.example.eventpro_mobile.DetailActivity
 import com.example.eventpro_mobile.R
-import com.example.eventpro_mobile.data.Event
 import com.example.eventpro_mobile.data.EventRepository
-import com.example.eventpro_mobile.data.api.RetrofitClient
 import com.example.eventpro_mobile.databinding.FragmentJelajahBinding
 import com.example.eventpro_mobile.databinding.ItemCategoryChipBinding
 import com.example.eventpro_mobile.util.applySystemBarsPadding
@@ -94,6 +92,7 @@ class JelajahFragment : Fragment() {
         setupCategoryChips()
         binding.etSearch.doAfterTextChanged { applyFilter() }
         applyFilter()
+        loadEventsFromSupabase()
     }
 
     override fun onResume() {
@@ -150,33 +149,15 @@ class JelajahFragment : Fragment() {
         _binding = null
     }
 
+    /** Sinkron data event dari Supabase, lalu tampilkan ulang hasil filter. */
     private fun loadEventsFromSupabase() {
         viewLifecycleOwner.lifecycleScope.launch {
-            try {
-                val remoteEvents = RetrofitClient.service.getEvents(RetrofitClient.API_KEY)
-                val mappedEvents = remoteEvents.map { item ->
-                    Event(
-                        id = item.id.toInt(),
-                        title = item.title,
-                        category = item.category,
-                        organizer = item.organizer,
-                        dayDate = item.eventDate,
-                        shortDate = item.eventDate,
-                        time = "09:00 - 15:00 WIB",
-                        location = item.location,
-                        locationNote = "Lokasi acara",
-                        isOnline = item.location.contains("Zoom", ignoreCase = true) ||
-                                item.location.contains("Online", ignoreCase = true),
-                        quota = 100,
-                        remaining = 50,
-                        price = item.price.toInt(),
-                        description = "Event ${item.title} yang diselenggarakan oleh ${item.organizer}.",
-                        imageUrl = ""
-                    )
-                }
-                // Kirim mappedEvents ke adapter yang ada di fragment ini
-            } catch (e: Exception) {
-                Toast.makeText(requireContext(), "Gagal memuat event online", Toast.LENGTH_SHORT).show()
+            val success = EventRepository.syncFromSupabase()
+            if (_binding == null) return@launch
+            if (success) {
+                applyFilter()
+            } else {
+                Toast.makeText(requireContext(), "Offline: menampilkan data lokal", Toast.LENGTH_SHORT).show()
             }
         }
     }
