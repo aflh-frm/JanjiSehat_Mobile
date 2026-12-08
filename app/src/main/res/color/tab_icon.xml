@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Warna ikon tab: biru saat aktif, abu-abu saat tidak aktif (materi P10: tabIconTint) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/primary_blue" android:state_selected="true" />
+    <item android:color="@color/text_hint" />
+</selector>
