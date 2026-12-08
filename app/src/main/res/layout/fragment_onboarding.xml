@@ -26,7 +26,7 @@
             android:layout_height="96dp"
             android:layout_gravity="center"
             android:contentDescription="Ilustrasi"
-            app:tint="@color/primary_blue"
+            app:tint="@color/primary"
             tools:src="@drawable/ic_explore" />
     </FrameLayout>
 
@@ -38,13 +38,13 @@
         android:background="@drawable/bg_badge_primary"
         android:paddingHorizontal="14dp"
         android:paddingVertical="6dp"
-        android:textAppearance="@style/TextAppearance.EventPro.Badge"
-        android:textColor="@color/primary_blue"
+        android:textAppearance="@style/TextAppearance.JanjiSehat.Badge"
+        android:textColor="@color/primary"
         app:layout_constraintBottom_toTopOf="@+id/tvTitle"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/illustration"
-        tools:text="JELAJAH EVENT" />
+        tools:text="CARI DOKTER" />
 
     <TextView
         android:id="@+id/tvTitle"
@@ -59,7 +59,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tvTag"
-        tools:text="Temukan Event &amp; Seminar Impianmu" />
+        tools:text="Temukan Dokter yang Tepat" />
 
     <TextView
         android:id="@+id/tvDesc"

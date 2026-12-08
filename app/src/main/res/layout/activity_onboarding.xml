@@ -18,7 +18,7 @@
         android:background="?attr/selectableItemBackgroundBorderless"
         android:padding="8dp"
         android:text="Lewati"
-        android:textColor="@color/primary_blue"
+        android:textColor="@color/primary"
         android:textSize="14sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
@@ -44,14 +44,14 @@
         app:dotsSpacing="4dp"
         app:dotsWidthFactor="2.5"
         app:progressMode="false"
-        app:selectedDotColor="@color/primary_blue"
+        app:selectedDotColor="@color/primary"
         app:layout_constraintBottom_toTopOf="@+id/btnNext"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnNext"
-        style="@style/Widget.EventPro.Button"
+        style="@style/Widget.JanjiSehat.Button"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="24dp"

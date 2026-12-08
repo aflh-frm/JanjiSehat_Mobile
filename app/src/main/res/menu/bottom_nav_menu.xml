@@ -7,11 +7,11 @@
     <item
         android:id="@+id/nav_jelajah"
         android:icon="@drawable/ic_explore"
-        android:title="Jelajah" />
+        android:title="Cari" />
     <item
-        android:id="@+id/nav_tiket"
-        android:icon="@drawable/ic_ticket"
-        android:title="Tiket" />
+        android:id="@+id/nav_janji"
+        android:icon="@drawable/ic_janji"
+        android:title="Janji" />
 
     <item
         android:id="@+id/nav_catatan"

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 04 Beranda Peserta -->
+<!-- 04 Beranda Pasien -->
 <androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -38,10 +38,10 @@
                     android:layout_height="40dp"
                     android:background="@drawable/bg_avatar_circle"
                     android:gravity="center"
-                    android:textColor="@color/primary_blue"
+                    android:textColor="@color/primary"
                     android:textSize="14sp"
                     android:textStyle="bold"
-                    tools:text="PS" />
+                    tools:text="PD" />
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -58,12 +58,12 @@
                         android:maxLines="1"
                         android:textColor="@color/white_70"
                         android:textSize="12sp"
-                        tools:text="Halo, Peserta Seminar" />
+                        tools:text="Halo, Pasien Demo" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Siap cari ilmu baru?"
+                        android:text="Semoga sehat selalu hari ini"
                         android:textColor="@color/white"
                         android:textSize="15sp"
                         android:textStyle="bold" />
@@ -100,7 +100,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="20dp"
-                android:text="Temukan &amp; Ikuti"
+                android:text="Konsultasi Mudah"
                 android:textColor="@color/white"
                 android:textSize="22sp"
                 android:textStyle="bold" />
@@ -108,7 +108,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Event Impianmu"
+                android:text="dengan Dokter Terpercaya"
                 android:textColor="@color/primary_soft"
                 android:textSize="22sp"
                 android:textStyle="bold" />
@@ -138,7 +138,7 @@
                     android:layout_marginHorizontal="10dp"
                     android:layout_weight="1"
                     android:background="@null"
-                    android:hint="Cari event apa hari ini?"
+                    android:hint="Cari dokter atau spesialis..."
                     android:imeOptions="actionSearch"
                     android:importantForAutofill="no"
                     android:inputType="text"
@@ -178,7 +178,7 @@
             app:useDefaultMargins="true">
 
             <LinearLayout
-                android:id="@+id/cardCariEvent"
+                android:id="@+id/cardCariDokter"
                 android:layout_width="0dp"
                 android:layout_height="96dp"
                 android:background="@drawable/bg_primary_gradient"
@@ -194,7 +194,7 @@
                     android:layout_width="32dp"
                     android:layout_height="32dp"
                     android:background="@drawable/bg_circle_white_20"
-                    android:contentDescription="Cari Event"
+                    android:contentDescription="Cari Dokter"
                     android:padding="6dp"
                     android:src="@drawable/ic_search"
                     app:tint="@color/white" />
@@ -207,7 +207,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Cari Event"
+                    android:text="Cari Dokter"
                     android:textColor="@color/white"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -215,13 +215,13 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Seminar &amp; workshop"
+                    android:text="Umum &amp; spesialis"
                     android:textColor="@color/white_70"
                     android:textSize="11sp" />
             </LinearLayout>
 
             <LinearLayout
-                android:id="@+id/cardTiketSaya"
+                android:id="@+id/cardJanjiSaya"
                 android:layout_width="0dp"
                 android:layout_height="96dp"
                 android:background="@drawable/bg_card_outline"
@@ -237,10 +237,10 @@
                     android:layout_width="32dp"
                     android:layout_height="32dp"
                     android:background="@drawable/bg_icon_square"
-                    android:contentDescription="Tiket Saya"
+                    android:contentDescription="Janji Saya"
                     android:padding="6dp"
-                    android:src="@drawable/ic_ticket"
-                    app:tint="@color/primary_blue" />
+                    android:src="@drawable/ic_janji"
+                    app:tint="@color/primary" />
 
                 <Space
                     android:layout_width="match_parent"
@@ -250,16 +250,16 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Tiket Saya"
+                    android:text="Janji Saya"
                     android:textColor="@color/text_primary"
                     android:textSize="14sp"
                     android:textStyle="bold" />
 
                 <TextView
-                    android:id="@+id/tvTicketCount"
+                    android:id="@+id/tvJanjiCount"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Status &amp; e-tiket"
+                    android:text="Status &amp; kartu antrean"
                     android:textColor="@color/text_secondary"
                     android:textSize="11sp" />
             </LinearLayout>
@@ -270,7 +270,7 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="20dp"
             android:layout_marginTop="12dp"
-            android:text="Kategori"
+            android:text="Spesialis"
             android:textColor="@color/text_primary"
             android:textSize="16sp"
             android:textStyle="bold" />
@@ -304,7 +304,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Event Terbaru"
+                android:text="Jadwal Dokter Terdekat"
                 android:textColor="@color/text_primary"
                 android:textSize="16sp"
                 android:textStyle="bold" />
@@ -316,12 +316,12 @@
                 android:background="?attr/selectableItemBackground"
                 android:padding="4dp"
                 android:text="Lihat Semua"
-                android:textColor="@color/primary_blue"
+                android:textColor="@color/primary"
                 android:textSize="13sp"
                 android:textStyle="bold" />
         </LinearLayout>
 
-        <!-- Event Terbaru: RecyclerView horizontal -->
+        <!-- Dokter Terbaru: RecyclerView horizontal -->
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/rvLatest"
             android:layout_width="match_parent"
@@ -340,7 +340,7 @@
             android:background="@drawable/bg_card_outline"
             android:gravity="center"
             android:padding="24dp"
-            android:text="Belum ada event di kategori ini."
+            android:text="Belum ada jadwal dokter untuk spesialis ini."
             android:textColor="@color/text_secondary"
             android:textSize="13sp"
             android:visibility="gone" />

@@ -16,8 +16,8 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:title="Catatan Saya"
-        app:titleTextAppearance="@style/TextAppearance.EventPro.ToolbarTitle" />
+        app:title="Catatan Kesehatan"
+        app:titleTextAppearance="@style/TextAppearance.JanjiSehat.ToolbarTitle" />
 
     <TextView
         android:id="@+id/tvCount"
@@ -92,7 +92,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
             android:gravity="center"
-            android:text="Tekan tombol + untuk mencatat persiapan event, link Zoom, atau hal penting lainnya."
+            android:text="Tekan tombol + untuk mencatat keluhan, obat, hasil pemeriksaan, atau pertanyaan untuk dokter."
             android:textColor="@color/text_secondary"
             android:textSize="13sp" />
     </LinearLayout>
@@ -105,7 +105,7 @@
         android:layout_margin="16dp"
         android:contentDescription="Tambah catatan"
         android:src="@drawable/ic_add"
-        app:backgroundTint="@color/primary_blue"
+        app:backgroundTint="@color/primary"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:tint="@color/white" />

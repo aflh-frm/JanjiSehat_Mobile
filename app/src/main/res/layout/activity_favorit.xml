@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Event Favorit (materi ListView: ArrayAdapter + simple_list_item_1) -->
+<!-- Dokter Favorit (materi ListView: ArrayAdapter + simple_list_item_1) -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -15,7 +15,7 @@
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         app:navigationIconTint="@color/text_primary"
-        app:titleTextAppearance="@style/TextAppearance.EventPro.ToolbarTitle" />
+        app:titleTextAppearance="@style/TextAppearance.JanjiSehat.ToolbarTitle" />
 
     <TextView
         android:id="@+id/tvInfo"
@@ -23,7 +23,7 @@
         android:layout_height="wrap_content"
         android:paddingHorizontal="16dp"
         android:paddingBottom="8dp"
-        android:text="Ketuk judul event untuk melihat detail."
+        android:text="Ketuk nama dokter untuk melihat profil dan jadwal praktik."
         android:textColor="@color/text_secondary"
         android:textSize="12sp" />
 
@@ -48,7 +48,7 @@
             android:layout_height="match_parent"
             android:gravity="center"
             android:padding="32dp"
-            android:text="Belum ada event favorit.\nTekan ikon hati di halaman detail event untuk menyimpannya."
+            android:text="Belum ada dokter favorit.\nTekan ikon hati di halaman detail dokter untuk menyimpannya."
             android:textColor="@color/text_secondary"
             android:textSize="13sp"
             android:visibility="gone" />

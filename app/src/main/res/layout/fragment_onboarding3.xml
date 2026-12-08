@@ -27,7 +27,7 @@
             android:layout_gravity="center"
             android:contentDescription="Ilustrasi"
             android:src="@drawable/ic_qr"
-            app:tint="@color/primary_blue" />
+            app:tint="@color/primary" />
     </FrameLayout>
 
     <TextView
@@ -38,13 +38,13 @@
         android:background="@drawable/bg_badge_primary"
         android:paddingHorizontal="14dp"
         android:paddingVertical="6dp"
-        android:textAppearance="@style/TextAppearance.EventPro.Badge"
-        android:textColor="@color/primary_blue"
+        android:textAppearance="@style/TextAppearance.JanjiSehat.Badge"
+        android:textColor="@color/primary"
         app:layout_constraintBottom_toTopOf="@+id/tvTitle"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/illustration"
-        android:text="E-TIKET DIGITAL" />
+        android:text="KARTU ANTREAN" />
 
     <TextView
         android:id="@+id/tvTitle"
@@ -59,7 +59,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tvTag"
-        android:text="E-Tiket Instan dengan QR Code" />
+        android:text="Kartu Antrean dengan QR Code" />
 
     <TextView
         android:id="@+id/tvDesc"
@@ -74,6 +74,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tvTitle"
-        android:text="Setelah pembayaran dikonfirmasi EO, e-tiket ber-QR siap ditunjukkan saat check-in." />
+        android:text="Setelah janji dikonfirmasi klinik, tunjukkan kartu antrean ber-QR ke petugas pendaftaran." />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

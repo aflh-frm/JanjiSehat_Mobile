@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo JanjiSehat: lingkaran gradasi hijau toska + tanda plus medis + garis detak jantung -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <path android:pathData="M60,0 C93.137,0 120,26.863 120,60 C120,93.137 93.137,120 60,120 C26.863,120 0,93.137 0,60 C0,26.863 26.863,0 60,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:angle="135"
+                android:endColor="#0EA5E9"
+                android:startColor="#0E9F8E"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+
+    <!-- Tanda plus medis -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,26 L69,26 C71.2,26 73,27.8 73,30 L73,47 L90,47 C92.2,47 94,48.8 94,51 L94,69 C94,71.2 92.2,73 90,73 L73,73 L73,90 C73,92.2 71.2,94 69,94 L51,94 C48.8,94 47,92.2 47,90 L47,73 L30,73 C27.8,73 26,71.2 26,69 L26,51 C26,48.8 27.8,47 30,47 L47,47 L47,30 C47,27.8 48.8,26 51,26 Z" />
+
+    <!-- Garis detak jantung -->
+    <path
+        android:pathData="M32,60 L48,60 L53,50 L60,72 L66,54 L70,60 L88,60"
+        android:strokeWidth="4"
+        android:strokeColor="#0E9F8E"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

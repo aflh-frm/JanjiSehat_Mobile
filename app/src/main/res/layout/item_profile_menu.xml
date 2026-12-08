@@ -20,8 +20,8 @@
         android:background="@drawable/bg_icon_square"
         android:contentDescription="Ikon menu"
         android:padding="8dp"
-        app:tint="@color/primary_blue"
-        tools:src="@drawable/ic_ticket" />
+        app:tint="@color/primary"
+        tools:src="@drawable/ic_janji" />
 
     <TextView
         android:id="@+id/tvTitle"
@@ -32,7 +32,7 @@
         android:textColor="@color/text_primary"
         android:textSize="14sp"
         android:textStyle="bold"
-        tools:text="Tiket Saya" />
+        tools:text="Janji Saya" />
 
     <ImageView
         android:layout_width="20dp"

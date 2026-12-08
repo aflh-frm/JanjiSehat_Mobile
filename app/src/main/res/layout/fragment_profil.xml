@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Profil Peserta -->
+<!-- Profil Pasien -->
 <androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -42,10 +42,10 @@
                 android:layout_height="76dp"
                 android:background="@drawable/bg_avatar_circle"
                 android:gravity="center"
-                android:textColor="@color/primary_blue"
+                android:textColor="@color/primary"
                 android:textSize="26sp"
                 android:textStyle="bold"
-                tools:text="PS" />
+                tools:text="PD" />
 
             <TextView
                 android:id="@+id/tvName"
@@ -55,7 +55,7 @@
                 android:textColor="@color/white"
                 android:textSize="18sp"
                 android:textStyle="bold"
-                tools:text="Peserta Seminar" />
+                tools:text="Pasien Demo" />
 
             <TextView
                 android:id="@+id/tvEmail"
@@ -64,7 +64,7 @@
                 android:layout_marginTop="2dp"
                 android:textColor="@color/white_70"
                 android:textSize="13sp"
-                tools:text="peserta@eventpro.id" />
+                tools:text="pasien@gmail.com" />
 
             <TextView
                 android:id="@+id/tvRole"
@@ -74,15 +74,15 @@
                 android:background="@drawable/bg_badge_white"
                 android:paddingHorizontal="12dp"
                 android:paddingVertical="4dp"
-                android:textAppearance="@style/TextAppearance.EventPro.Badge"
+                android:textAppearance="@style/TextAppearance.JanjiSehat.Badge"
                 android:textColor="@color/white"
-                tools:text="PESERTA" />
+                tools:text="PASIEN" />
         </LinearLayout>
         </FrameLayout>
 
-        <!-- Ringkasan tiket -->
+        <!-- Ringkasan janji temu -->
         <com.google.android.material.card.MaterialCardView
-            style="@style/Widget.EventPro.Card"
+            style="@style/Widget.JanjiSehat.Card"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="20dp"
@@ -107,14 +107,14 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="0"
-                        android:textColor="@color/primary_blue"
+                        android:textColor="@color/primary"
                         android:textSize="20sp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Total Tiket"
+                        android:text="Total Janji"
                         android:textColor="@color/text_secondary"
                         android:textSize="11sp" />
                 </LinearLayout>
@@ -134,14 +134,14 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="0"
-                        android:textColor="@color/primary_blue"
+                        android:textColor="@color/primary"
                         android:textSize="20sp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Terdaftar"
+                        android:text="Terkonfirmasi"
                         android:textColor="@color/text_secondary"
                         android:textSize="11sp" />
                 </LinearLayout>
@@ -161,7 +161,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="0"
-                        android:textColor="@color/primary_blue"
+                        android:textColor="@color/primary"
                         android:textSize="20sp"
                         android:textStyle="bold" />
 
@@ -186,7 +186,7 @@
             android:textStyle="bold" />
 
         <com.google.android.material.card.MaterialCardView
-            style="@style/Widget.EventPro.Card.Outlined"
+            style="@style/Widget.JanjiSehat.Card.Outlined"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="20dp"
@@ -198,7 +198,7 @@
                 android:orientation="vertical">
 
                 <include
-                    android:id="@+id/menuTiket"
+                    android:id="@+id/menuJanji"
                     layout="@layout/item_profile_menu" />
 
                 <include
@@ -225,7 +225,7 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnLogout"
-            style="@style/Widget.EventPro.Button.Danger"
+            style="@style/Widget.JanjiSehat.Button.Danger"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="20dp"
@@ -239,7 +239,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:gravity="center"
-            android:text="EventPro v1.0 • Aplikasi Manajemen Event &amp; Seminar"
+            android:text="JanjiSehat v1.0 • Aplikasi Janji Temu Dokter"
             android:textColor="@color/text_hint"
             android:textSize="11sp" />
     </LinearLayout>

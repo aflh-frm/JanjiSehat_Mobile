@@ -27,7 +27,7 @@
             android:layout_gravity="center"
             android:contentDescription="Ilustrasi"
             android:src="@drawable/ic_upload"
-            app:tint="@color/primary_blue" />
+            app:tint="@color/primary" />
     </FrameLayout>
 
     <TextView
@@ -38,13 +38,13 @@
         android:background="@drawable/bg_badge_primary"
         android:paddingHorizontal="14dp"
         android:paddingVertical="6dp"
-        android:textAppearance="@style/TextAppearance.EventPro.Badge"
-        android:textColor="@color/primary_blue"
+        android:textAppearance="@style/TextAppearance.JanjiSehat.Badge"
+        android:textColor="@color/primary"
         app:layout_constraintBottom_toTopOf="@+id/tvTitle"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/illustration"
-        android:text="DAFTAR &amp; BAYAR" />
+        android:text="JANJI TEMU" />
 
     <TextView
         android:id="@+id/tvTitle"
@@ -59,7 +59,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tvTag"
-        android:text="Pemesanan &amp; Pembayaran Praktis" />
+        android:text="Buat Janji Tanpa Antre Lama" />
 
     <TextView
         android:id="@+id/tvDesc"
@@ -74,6 +74,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tvTitle"
-        android:text="Pilih event, transfer ke rekening penyelenggara, lalu unggah bukti pembayaran langsung dari aplikasi." />
+        android:text="Pilih jadwal dokter, bayar biaya konsultasi atau gunakan BPJS, lalu unggah bukti pembayaran dari aplikasi." />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

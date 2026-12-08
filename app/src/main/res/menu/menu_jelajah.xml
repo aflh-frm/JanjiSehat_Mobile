@@ -4,7 +4,7 @@
     <item
         android:id="@+id/action_filter"
         android:icon="@drawable/ic_filter"
-        android:title="Filter harga"
+        android:title="Filter biaya"
         app:iconTint="@color/text_primary"
         app:showAsAction="always" />
 </menu>

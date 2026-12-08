@@ -3,7 +3,7 @@
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    style="@style/Widget.EventPro.Card.Outlined"
+    style="@style/Widget.JanjiSehat.Card.Outlined"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginBottom="10dp"
@@ -34,7 +34,7 @@
                 android:paddingHorizontal="8dp"
                 android:paddingVertical="2dp"
                 android:text="Disematkan"
-                android:textColor="@color/primary_blue"
+                android:textColor="@color/primary"
                 android:textSize="10sp"
                 android:textStyle="bold"
                 android:visibility="gone"
@@ -47,7 +47,7 @@
                 android:textColor="@color/text_primary"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                tools:text="Persiapan Workshop UI/UX" />
+                tools:text="Kontrol gula darah" />
 
             <TextView
                 android:id="@+id/tvContent"
@@ -58,7 +58,7 @@
                 android:maxLines="3"
                 android:textColor="@color/text_secondary"
                 android:textSize="13sp"
-                tools:text="Bawa laptop, charger, dan install Figma sebelum acara dimulai." />
+                tools:text="Puasa 8 jam sebelum cek darah, bawa hasil lab bulan lalu." />
 
             <TextView
                 android:id="@+id/tvDate"

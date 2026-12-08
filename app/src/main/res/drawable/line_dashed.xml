@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Garis sobekan tiket. View pemakai harus layerType="software" -->
+<!-- Garis sobekan kartu. View pemakai harus layerType="software" -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="line">
     <stroke

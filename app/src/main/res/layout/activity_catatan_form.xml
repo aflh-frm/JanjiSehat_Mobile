@@ -18,11 +18,11 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:navigationIconTint="@color/text_primary"
-        app:titleTextAppearance="@style/TextAppearance.EventPro.ToolbarTitle" />
+        app:titleTextAppearance="@style/TextAppearance.JanjiSehat.ToolbarTitle" />
 
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/cardForm"
-        style="@style/Widget.EventPro.Card.Outlined"
+        style="@style/Widget.JanjiSehat.Card.Outlined"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_margin="16dp"
@@ -38,7 +38,7 @@
 
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/tilTitle"
-                style="@style/Widget.EventPro.TextInput"
+                style="@style/Widget.JanjiSehat.TextInput"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="Judul"
@@ -56,12 +56,12 @@
 
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/tilContent"
-                style="@style/Widget.EventPro.TextInput"
+                style="@style/Widget.JanjiSehat.TextInput"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:hint="Isi catatan"
-                app:helperText="Contoh: barang yang dibawa, link Zoom, jadwal">
+                android:hint="Isi catatan kesehatan"
+                app:helperText="Contoh: keluhan, obat yang diminum, hasil pemeriksaan">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/etContent"
@@ -76,7 +76,7 @@
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnSaveNote"
-        style="@style/Widget.EventPro.Button"
+        style="@style/Widget.JanjiSehat.Button"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_margin="16dp"

@@ -15,7 +15,7 @@
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         app:navigationIconTint="@color/text_primary"
-        app:titleTextAppearance="@style/TextAppearance.EventPro.ToolbarTitle" />
+        app:titleTextAppearance="@style/TextAppearance.JanjiSehat.ToolbarTitle" />
 
     <TextView
         android:layout_width="match_parent"

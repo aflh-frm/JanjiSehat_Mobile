@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.eventpro_mobile"
+    namespace = "com.example.janjisehat"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.eventpro_mobile"
+        applicationId = "com.example.janjisehat"
         minSdk = 29
         targetSdk = 37
         versionCode = 1
@@ -46,13 +46,13 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
     // Library tambahan
-    implementation("androidx.recyclerview:recyclerview:1.3.2")     // Daftar event (RecyclerView)
+    implementation("androidx.recyclerview:recyclerview:1.3.2")     // Daftar dokter (RecyclerView)
     implementation("com.github.bumptech.glide:glide:4.16.0")      // Gambar dari URL (ListView/Custom Adapter)
     implementation("androidx.viewpager2:viewpager2:1.1.0")         // Onboarding (ViewPager2)
     implementation("com.tbuonomo:dotsindicator:5.1.0")             // Penanda halaman onboarding
-    implementation("com.google.zxing:core:3.5.3")                  // Generate QR Code e-tiket
+    implementation("com.google.zxing:core:3.5.3")                  // Generate QR Code kartu antrean
 
-    // Materi Pertemuan 12: Room Database (fitur Catatan Saya)
+    // Materi Pertemuan 12: Room Database (fitur Catatan Kesehatan)
     val roomVersion = "2.8.4"
     implementation("androidx.room:room-runtime:$roomVersion")
     implementation("androidx.room:room-ktx:$roomVersion")
@@ -62,6 +62,6 @@ dependencies {
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
 
-    // Fitur tambahan: peta lokasi event (osmdroid + tile CARTO)
+    // Fitur tambahan: peta lokasi praktik dokter (osmdroid + tile CARTO)
     implementation("org.osmdroid:osmdroid-android:6.1.20")
 }

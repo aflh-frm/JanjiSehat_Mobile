@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 08 Pembayaran Tiket (materi P5: CoordinatorLayout + AppBarLayout + NestedScrollView) -->
+<!-- 08 Pembayaran Konsultasi (materi P5: CoordinatorLayout + AppBarLayout + NestedScrollView) -->
 <androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -21,8 +21,8 @@
             android:layout_height="?attr/actionBarSize"
             app:layout_scrollFlags="scroll|enterAlways"
             app:navigationIconTint="@color/text_primary"
-            app:title="Pembayaran Tiket"
-            app:titleTextAppearance="@style/TextAppearance.EventPro.ToolbarTitle" />
+            app:title="Pembayaran Konsultasi"
+            app:titleTextAppearance="@style/TextAppearance.JanjiSehat.ToolbarTitle" />
     </com.google.android.material.appbar.AppBarLayout>
 
     <androidx.core.widget.NestedScrollView
@@ -38,9 +38,9 @@
             android:orientation="vertical"
             android:padding="20dp">
 
-            <!-- Ringkasan event -->
+            <!-- Ringkasan dokter -->
             <com.google.android.material.card.MaterialCardView
-                style="@style/Widget.EventPro.Card.Outlined"
+                style="@style/Widget.JanjiSehat.Card.Outlined"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
 
@@ -57,13 +57,13 @@
                         android:orientation="horizontal">
 
                         <com.google.android.material.imageview.ShapeableImageView
-                            android:id="@+id/imgEvent"
+                            android:id="@+id/imgDokter"
                             android:layout_width="56dp"
                             android:layout_height="56dp"
                             android:background="@color/primary_soft"
-                            android:contentDescription="Gambar event"
+                            android:contentDescription="Foto dokter"
                             android:scaleType="centerCrop"
-                            app:shapeAppearanceOverlay="@style/ShapeAppearance.EventPro.Rounded12" />
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.JanjiSehat.Rounded12" />
 
                         <LinearLayout
                             android:layout_width="0dp"
@@ -81,7 +81,7 @@
                                 android:textColor="@color/text_primary"
                                 android:textSize="14sp"
                                 android:textStyle="bold"
-                                tools:text="Workshop UI/UX Design 2025" />
+                                tools:text="dr. Rina Amelia, Sp.A" />
 
                             <TextView
                                 android:id="@+id/tvSchedule"
@@ -90,7 +90,7 @@
                                 android:layout_marginTop="2dp"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12sp"
-                                tools:text="15 Jan 2026 • Zoom Meeting" />
+                                tools:text="14 Des 2026 • RS Awal Bros Pekanbaru" />
                         </LinearLayout>
                     </LinearLayout>
 
@@ -117,21 +117,21 @@
                             android:id="@+id/tvTotal"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:textColor="@color/primary_blue"
+                            android:textColor="@color/primary"
                             android:textSize="16sp"
                             android:textStyle="bold"
                             tools:text="Rp 150.000" />
                     </LinearLayout>
 
                     <TextView
-                        android:id="@+id/tvTicketCode"
+                        android:id="@+id/tvKodeJanji"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:fontFamily="monospace"
                         android:textColor="@color/text_hint"
                         android:textSize="11sp"
-                        tools:text="Kode: EVP-2026-00217" />
+                        tools:text="Kode: JS-2026-00217" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
@@ -145,7 +145,7 @@
                 android:textStyle="bold" />
 
             <com.google.android.material.card.MaterialCardView
-                style="@style/Widget.EventPro.Card.Outlined"
+                style="@style/Widget.JanjiSehat.Card.Outlined"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp">
@@ -194,7 +194,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="a.n EventPro Indonesia"
+                            android:text="a.n JanjiSehat Indonesia"
                             android:textColor="@color/text_secondary"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -208,7 +208,7 @@
                         android:padding="10dp"
                         android:scaleType="fitCenter"
                         android:src="@drawable/ic_copy"
-                        app:tint="@color/primary_blue" />
+                        app:tint="@color/primary" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
@@ -253,14 +253,14 @@
                         android:contentDescription="Upload"
                         android:padding="10dp"
                         android:src="@drawable/ic_upload"
-                        app:tint="@color/primary_blue" />
+                        app:tint="@color/primary" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="10dp"
                         android:text="Ketuk untuk memilih foto"
-                        android:textColor="@color/primary_blue"
+                        android:textColor="@color/primary"
                         android:textSize="13sp"
                         android:textStyle="bold" />
 
@@ -281,7 +281,7 @@
                     android:padding="4dp"
                     android:scaleType="centerCrop"
                     android:visibility="gone"
-                    app:shapeAppearanceOverlay="@style/ShapeAppearance.EventPro.Rounded12" />
+                    app:shapeAppearanceOverlay="@style/ShapeAppearance.JanjiSehat.Rounded12" />
 
                 <TextView
                     android:id="@+id/tvChangePhoto"
@@ -293,7 +293,7 @@
                     android:paddingHorizontal="10dp"
                     android:paddingVertical="4dp"
                     android:text="Ganti foto"
-                    android:textColor="@color/primary_blue"
+                    android:textColor="@color/primary"
                     android:textSize="11sp"
                     android:textStyle="bold"
                     android:visibility="gone" />
@@ -319,14 +319,14 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="8dp"
                     android:layout_weight="1"
-                    android:text="Tiket aktif setelah bukti pembayaran dikonfirmasi oleh Event Organizer."
+                    android:text="Kartu antrean aktif setelah bukti pembayaran dikonfirmasi oleh pihak klinik."
                     android:textColor="@color/color_warning"
                     android:textSize="12sp" />
             </LinearLayout>
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnSubmit"
-                style="@style/Widget.EventPro.Button"
+                style="@style/Widget.JanjiSehat.Button"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="20dp"
@@ -335,7 +335,7 @@
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnCancel"
-                style="@style/Widget.EventPro.Button.Text"
+                style="@style/Widget.JanjiSehat.Button.Text"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"

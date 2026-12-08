@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "EventPro_Mobile"
+rootProject.name = "JanjiSehat"
 include(":app")
  

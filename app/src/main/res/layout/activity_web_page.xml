@@ -21,13 +21,13 @@
             android:layout_height="?attr/actionBarSize"
             app:layout_scrollFlags="scroll|enterAlways"
             app:navigationIconTint="@color/text_primary"
-            app:titleTextAppearance="@style/TextAppearance.EventPro.ToolbarTitle" />
+            app:titleTextAppearance="@style/TextAppearance.JanjiSehat.ToolbarTitle" />
 
         <com.google.android.material.progressindicator.LinearProgressIndicator
             android:id="@+id/progress"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            app:indicatorColor="@color/primary_blue"
+            app:indicatorColor="@color/primary"
             app:trackColor="@color/primary_light" />
     </com.google.android.material.appbar.AppBarLayout>
 
