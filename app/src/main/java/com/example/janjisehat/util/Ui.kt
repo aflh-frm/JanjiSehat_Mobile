@@ -15,9 +15,9 @@ import com.example.janjisehat.data.StatusJanji
 import java.text.NumberFormat
 import java.util.Locale
 
-/** 150000 -> "Rp 150.000", 0 -> "GRATIS" */
+/** 150000 -> "Rp 150.000", 0 -> "BPJS" */
 fun Int.toRupiah(): String {
-    if (this == 0) return "GRATIS"
+    if (this == 0) return "BPJS"
     val format = NumberFormat.getNumberInstance(Locale.forLanguageTag("id-ID"))
     return "Rp " + format.format(this)
 }

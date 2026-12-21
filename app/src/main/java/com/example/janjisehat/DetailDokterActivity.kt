@@ -205,7 +205,7 @@ class DetailDokterActivity : AppCompatActivity() {
         val janji = janjiRepository.findByDokter(dokter.id)
         binding.btnBuy.isEnabled = true
         binding.btnBuy.text = when (janji?.status) {
-            null -> if (dokter.isFree) "Buat Janji (BPJS)" else "Buat Janji Temu"
+            null -> "Buat Janji Temu"
             StatusJanji.MENUNGGU_PEMBAYARAN, StatusJanji.DITOLAK -> "Bayar Sekarang"
             StatusJanji.MENUNGGU_KONFIRMASI -> {
                 binding.btnBuy.isEnabled = false

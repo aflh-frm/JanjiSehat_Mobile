@@ -22,7 +22,7 @@ object DokterRepository {
 
     enum class BiayaFilter(val label: String) {
         SEMUA("Semua biaya"),
-        GRATIS("Gratis (BPJS)"),
+        GRATIS("BPJS"),
         BERBAYAR("Berbayar")
     }
 
@@ -57,7 +57,7 @@ object DokterRepository {
             quota = 40,
             remaining = 17,
             price = 0,
-            description = "Dokter umum yang melayani pemeriksaan kesehatan dasar, keluhan ringan, surat keterangan sehat, dan rujukan ke dokter spesialis. Gratis untuk peserta BPJS Kesehatan.",
+            description = "Dokter umum yang melayani pemeriksaan kesehatan dasar, keluhan ringan, surat keterangan sehat, dan rujukan ke dokter spesialis. Melayani peserta BPJS Kesehatan.",
             imageUrl = "https://ui-avatars.com/api/?name=Budi+Santoso&size=400&background=0E9F8E&color=ffffff&bold=true"
         ),
         Dokter(
