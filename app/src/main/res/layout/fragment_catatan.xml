@@ -42,15 +42,15 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tvCount" />
 
-    <!-- Daftar catatan dari Room (NoteDao.getAll) -->
+    <!-- Daftar catatan dalam grid 2 kolom (GridLayoutManager) -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvNotes"
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:clipToPadding="false"
-        android:paddingHorizontal="16dp"
-        android:paddingTop="12dp"
-        android:paddingBottom="88dp"
+        android:paddingHorizontal="11dp"
+        android:paddingTop="7dp"
+        android:paddingBottom="83dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"

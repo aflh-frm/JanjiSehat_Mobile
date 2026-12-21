@@ -10,7 +10,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.lifecycleScope
-import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.GridLayoutManager
 import com.example.janjisehat.data.api.RetrofitClient
 import com.example.janjisehat.data.model.Note
 import com.example.janjisehat.databinding.FragmentCatatanBinding
@@ -40,7 +40,8 @@ class CatatanFragment : Fragment() {
             onDelete = { note -> confirmDelete(note) }
         )
 
-        binding.rvNotes.layoutManager = LinearLayoutManager(requireContext())
+        // GridLayoutManager: catatan tampil sebagai grid 2 kolom (materi Pertemuan 10)
+        binding.rvNotes.layoutManager = GridLayoutManager(requireContext(), 2)
         binding.rvNotes.adapter = adapter
 
         binding.fabAddNote.setOnClickListener { openForm() }
