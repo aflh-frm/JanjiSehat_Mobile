@@ -15,7 +15,7 @@ data class Dokter(
     val locationNote: String,  // keterangan kecil di bawah lokasi (poli, lantai, dll.)
     val quota: Int,            // kuota pasien per sesi
     val remaining: Int,        // sisa antrean
-    val price: Int,            // biaya konsultasi, 0 berarti gratis (BPJS)
+    val price: Int,            // biaya konsultasi, 0 berarti gratis
     val description: String,   // profil singkat dokter
     val imageUrl: String,
     val latitude: Double? = null,   // koordinat lokasi untuk peta (null = dicari otomatis lewat Geocoder)

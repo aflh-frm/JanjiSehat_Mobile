@@ -41,7 +41,7 @@ class JanjiRepository(context: Context) {
 
     fun findByDokter(dokterId: Int): JanjiTemu? = getAll().find { it.dokterId == dokterId }
 
-    /** Membuat janji temu baru. Layanan gratis (BPJS) langsung TERKONFIRMASI, berbayar menunggu pembayaran. */
+    /** Membuat janji temu baru. Layanan gratis langsung TERKONFIRMASI, berbayar menunggu pembayaran. */
     fun create(dokter: Dokter): JanjiTemu {
         val janji = JanjiTemu(
             code = nextCode(),
